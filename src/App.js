@@ -30,7 +30,7 @@ export default function App() {
           <Route path="/privacy" element={<Privacy />} />
           <Route path="/post/:id" element={<PostPage />} />
           {/* New Post page for full articles */}
-          <Route path="/post/:id" element={<PostPage />} />
+         
         </Routes>
       </Router>
     </ThemeProvider>

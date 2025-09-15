@@ -49,7 +49,7 @@ export default function ProBlog({ mode, setMode }) {
 
       <Header mode={mode} setMode={setMode} />
 
-      <Container sx={{ mt: 4 }} maxWidth="lg">
+      <Container sx={{ mt: 12 }} maxWidth="lg">
         {/* Hero Section */}
         <Paper
           sx={{

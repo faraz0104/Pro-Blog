@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet';
 import posts from '../data/posts.json';
@@ -13,6 +13,9 @@ export default function PostPage() {
 
   // Pick 3 related posts (excluding current one)
   const related = posts.filter((p) => p.id !== post.id).slice(0, 3);
+  useEffect(() => {
+  window.scrollTo(0, 0);
+}, [id]);
 
   return (
     <div style={{ padding: "2rem", maxWidth: "800px", margin: "auto" }}>
